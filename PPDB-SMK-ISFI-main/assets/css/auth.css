@@ -1,0 +1,27 @@
+/* CARD FORM */
+.card {
+    max-width: 400px;
+    width: 100%;
+    background-color: aliceblue;
+}
+
+/* TOMBOL REGISTER */
+.btn-regis {
+    background-color: #FFB347;
+    border: none;
+    width: 100%;
+}
+/* HOVER REGISTER */
+.btn-regis:hover {
+    background-color: #d78710;
+    color: #EEEE;
+}
+
+/* LINK LOGIN */
+.login-link {
+    color: #339bd2;
+    text-decoration: none;
+}
+.login-link:hover {
+    color: #945c08;
+}

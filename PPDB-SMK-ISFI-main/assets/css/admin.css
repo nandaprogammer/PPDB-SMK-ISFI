@@ -1,0 +1,286 @@
+/* RESET */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+/* LAYOUT */
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:220px;
+    background:#2c3e50;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h4{
+    margin-bottom:30px;
+    text-align:center;
+}
+
+.menu{
+    list-style:none;
+    padding:0;
+}
+
+.menu li{
+    margin-bottom:15px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:8px;
+    border-radius:5px;
+}
+
+.menu a:hover{
+    background:#34495e;
+}
+
+/* CONTENT */
+.content-area{
+    flex:1;
+    padding:30px;
+}
+
+/* TITLE */
+.content-area h2{
+    margin-bottom:20px;
+}
+
+/* TABLE */
+.table-admin{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.table-admin th{
+    background:#f1f1f1;
+    padding:12px;
+    text-align:center;
+}
+
+.table-admin td{
+    padding:10px;
+    text-align:center;
+    border-top:1px solid #eee;
+}
+
+/* STATUS BADGE */
+.status{
+    padding:5px 10px;
+    border-radius:20px;
+    color:white;
+    font-size:12px;
+}
+
+.status.menunggu{
+    background:#f39c12;
+}
+
+.status.lulus{
+    background:#27ae60;
+}
+
+.status.tidak_lulus{
+    background: #e74c3c;
+}
+
+/* BUTTON AKSI */
+.btn{
+    padding:5px 10px;
+    border-radius:5px;
+    text-decoration:none;
+    font-size:12px;
+    color:white;
+}
+
+.btn-menunggu{
+    background:#f39c12;
+}
+
+.btn-lulus{
+    background:#27ae60;
+}
+
+.btn-tidak_lulus{
+    background:#e74c3c;
+}
+
+/* HOVER BUTTON */
+.btn:hover{
+    opacity:0.8;
+}
+
+.table-admin{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.table-admin th{
+    background:#f1f1f1;
+    padding:12px;
+    text-align:center;
+}
+
+.table-admin td{
+    padding:10px;
+    text-align:center;
+    border-top:1px solid #eee;
+}
+
+.logo{
+    width:50px;
+    height:auto;
+}
+
+.logo-area{
+    text-align:center;
+}
+
+.logo{
+    max-width:45px;
+}
+/* TEXT */
+.step p{
+    font-size:13px;
+}
+
+.sidebar {
+    position: relative;
+}
+
+.btn-logout {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+
+    background: #e74c3c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #c0392b;
+}
+
+.img-fluid {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* TITLE */
+.title-detail {
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid-detail {
+    display: flex;
+    gap: 30px;
+}
+
+/* BOX */
+.box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* DATA */
+.data-box .info {
+    margin-bottom: 15px;
+}
+
+.data-box span {
+    font-size: 12px;
+    color: #888;
+}
+
+.data-box p {
+    font-weight: 600;
+}
+
+/* FILE */
+.file-box {
+    display: block;
+}
+
+.file-item {
+    text-align: center;
+}
+
+.file-item img {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    margin-top: 10px;
+}
+
+/* EMPTY */
+.empty {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* BUTTON */
+.btn-back {
+    display: inline-block;
+    margin-top: 20px;
+    background: #213C51;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* ===== FIX BERKAS FINAL ===== */
+
+.file-row {
+    display: flex;
+    gap: 20px;
+}
+
+.file-row .file-item {
+    flex: 1;
+    text-align: center;
+}
+
+.file-row img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.bottom-action {
+    margin-top: 30px;
+    text-align: center;
+}
